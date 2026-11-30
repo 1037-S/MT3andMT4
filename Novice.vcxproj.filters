@@ -116,6 +116,12 @@
     <Filter Include="MT4\01\01_03">
       <UniqueIdentifier>{2bf1c8ca-794b-429f-b684-5f3a7b36518a}</UniqueIdentifier>
     </Filter>
+    <Filter Include="MT4\02">
+      <UniqueIdentifier>{0510f480-0944-4b5b-a53c-ab39384585d8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MT4\02\02_00">
+      <UniqueIdentifier>{1d9256b8-a436-47ee-bc70-0bfcff794f60}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="C:\KamataEngine\Adapter\Novice.cpp">
@@ -201,6 +207,9 @@
     </ClCompile>
     <ClCompile Include="QuaternionRotate2.cpp">
       <Filter>MT4\01\01_03</Filter>
+    </ClCompile>
+    <ClCompile Include="Slope.cpp">
+      <Filter>MT4\02\02_00</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -366,5 +375,12 @@
     <ClInclude Include="QuaternionRotate2.h">
       <Filter>MT4\01\01_03</Filter>
     </ClInclude>
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="Slope.h">
+      <Filter>MT4\02\02_00</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Novice.rc" />
   </ItemGroup>
 </Project>

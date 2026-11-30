@@ -7,8 +7,9 @@
 #include "GRID.h"
 #include "MakeMatrix.h"
 //#include "CameraMT4.h"
-#include "QuaternionRotate2.h"
+//#include "QuaternionRotate2.h"
 //#include "QuatenionDirection.h"
+#include "Slope.h"
 #include <cmath>
 #ifdef _DEBUG
 #include <imgui.h>
@@ -32,7 +33,7 @@ private:
 	GRID grid_;
 	//CameraMT4 gM4_;
 	//QuaternionClass quaternion_;
-	QuaternionRotate2 qRotate_;
+	Slope slope_;
 	//QuatenionDirection qDirection_;
 
 	//POLYGON polygon_;

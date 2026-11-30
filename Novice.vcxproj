@@ -130,6 +130,7 @@ xcopy C:\KamataEngine\DirectXGame\Resources "$(OutDirFullPath)NoviceResources" /
     <ClCompile Include="QuaternionRotate2.cpp" />
     <ClCompile Include="Rotate.cpp" />
     <ClCompile Include="RringPlineVer2.cpp" />
+    <ClCompile Include="Slope.cpp" />
     <ClCompile Include="SphereSecond.cpp" />
     <ClCompile Include="Tangle.cpp" />
     <ClCompile Include="Vectol.cpp" />
@@ -184,13 +185,18 @@ xcopy C:\KamataEngine\DirectXGame\Resources "$(OutDirFullPath)NoviceResources" /
     <ClInclude Include="Quaternion.h" />
     <ClInclude Include="QuaternionRotate.h" />
     <ClInclude Include="QuaternionRotate2.h" />
+    <ClInclude Include="resource.h" />
     <ClInclude Include="Rotate.h" />
     <ClInclude Include="RringPlineVer2.h" />
+    <ClInclude Include="Slope.h" />
     <ClInclude Include="SphereSecond.h" />
     <ClInclude Include="Tangle.h" />
     <ClInclude Include="Vectol.h" />
     <ClInclude Include="Vector3Mas.h" />
     <ClInclude Include="WorldM4.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Novice.rc" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

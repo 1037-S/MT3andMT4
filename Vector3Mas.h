@@ -21,6 +21,10 @@ public:
 	static float Length(const Vector3& v);
 	// 正規化
 	static Vector3 Normalize(const Vector3& v);
+	// 長さ(ノルム)(Vector2)
+	static float Length(const Vector2& v);
+	// 正規化(Vector2)
+	static Vector2 Normalize(const Vector2& v);
 
 	void VectorScreenPrintf(int x, int y, const Vector3& vector, const char* label);
 

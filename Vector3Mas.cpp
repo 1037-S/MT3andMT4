@@ -68,6 +68,30 @@ Vector3 Vector3Mas::Normalize(const Vector3& v) {
 
 	return result;
 }
+// 長さ(ノルム)(Vector2)
+float Vector3Mas::Length(const Vector2& v) {
+	float result = {};
+
+	result = sqrtf(v.x * v.x + v.y * v.y);
+
+	return result;
+}
+
+Vector2 Vector3Mas::Normalize(const Vector2& v) {
+	Vector2 result = {};
+
+	float len = Length(v);
+
+	if (len == 0.0f) {
+		return {0.0f, 0.0f};
+	}
+
+	result.x = v.x / len;
+	result.y = v.y / len;
+
+
+	return result;
+}
 
 
 void Vector3Mas::VectorScreenPrintf(int x, int y, const Vector3& vector, const char* label) {

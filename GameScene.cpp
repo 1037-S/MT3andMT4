@@ -4,23 +4,23 @@
 GameScene::~GameScene() {}
 
 void GameScene::Initialize() {
-	grid_.Initialize();
-	qRotate_.Initialize();
+	//grid_.Initialize();
+	slope_.Initialize();
 }
 
 void GameScene::Update(char* keys) {
 
-	grid_.Update();
-	qRotate_.Update();
+	//grid_.Update();
+	slope_.Update();
 
 #ifdef _DEBUG
 	ImGui::Begin("Window");
 	//ImGui::DragFloat3("CameraTranslate", &cameraTranslate_.x, 0.01f);
 	//ImGui::DragFloat3("CameraRotate", &cameraRotate_.x, 0.01f);
+	slope_.ImguiUpdate();
 	
 	ImGui::End();
 
-	//overRood_.ImguiUpdate();
 
 	float cameraSpeed = 0.05f;
 	if (keys[DIK_E]) {
@@ -68,6 +68,6 @@ void GameScene::Update(char* keys) {
 }
 
 void GameScene::Draw() {
-	grid_.Draw(viewProjectionMatrix_, viewPortMatrix_);
-	qRotate_.Draw();
+	//grid_.Draw(viewProjectionMatrix_, viewPortMatrix_);
+	slope_.Draw();
 }
