@@ -122,6 +122,9 @@
     <Filter Include="MT4\02\02_00">
       <UniqueIdentifier>{1d9256b8-a436-47ee-bc70-0bfcff794f60}</UniqueIdentifier>
     </Filter>
+    <Filter Include="MT4\02\02_01">
+      <UniqueIdentifier>{79ceab34-872b-491a-89f9-d9b69477fa43}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="C:\KamataEngine\Adapter\Novice.cpp">
@@ -210,6 +213,9 @@
     </ClCompile>
     <ClCompile Include="Slope.cpp">
       <Filter>MT4\02\02_00</Filter>
+    </ClCompile>
+    <ClCompile Include="Beziers.cpp">
+      <Filter>MT4\02\02_01</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -378,6 +384,9 @@
     <ClInclude Include="resource.h" />
     <ClInclude Include="Slope.h">
       <Filter>MT4\02\02_00</Filter>
+    </ClInclude>
+    <ClInclude Include="Beziers.h">
+      <Filter>MT4\02\02_01</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

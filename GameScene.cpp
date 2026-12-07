@@ -5,19 +5,19 @@ GameScene::~GameScene() {}
 
 void GameScene::Initialize() {
 	//grid_.Initialize();
-	slope_.Initialize();
+	beziers_.Initialize();
 }
 
 void GameScene::Update(char* keys) {
 
 	//grid_.Update();
-	slope_.Update();
+	beziers_.Update();
 
 #ifdef _DEBUG
 	ImGui::Begin("Window");
 	//ImGui::DragFloat3("CameraTranslate", &cameraTranslate_.x, 0.01f);
 	//ImGui::DragFloat3("CameraRotate", &cameraRotate_.x, 0.01f);
-	slope_.ImguiUpdate();
+	beziers_.ImguiUpdate();
 	
 	ImGui::End();
 
@@ -69,5 +69,5 @@ void GameScene::Update(char* keys) {
 
 void GameScene::Draw() {
 	//grid_.Draw(viewProjectionMatrix_, viewPortMatrix_);
-	slope_.Draw();
+	beziers_.Draw();
 }

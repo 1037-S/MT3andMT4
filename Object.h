@@ -7,7 +7,13 @@ struct Matrix4x4 {
 struct Vector2 {
 	float x;
 	float y;
+	Vector2 operator-() const { return Vector2{-x, -y}; }
+	Vector2 operator+(const Vector2& v) const { return Vector2{x + v.x, y + v.y}; }
+	Vector2 operator-(const Vector2& v) const { return Vector2{x - v.x, y - v.y}; }
+	Vector2 operator*(float s) const { return Vector2{x * s, y * s}; }
 };
+
+inline Vector2 operator*(float s, const Vector2& v) { return Vector2{v.x * s, v.y * s}; }
 
 struct Vector3 {
 	float x;
